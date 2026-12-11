@@ -23,6 +23,10 @@ The parts that are easy to get wrong:
 - **Node comes from mise**, not a package. `config/mise/config.toml` names the
   version and mise's shims put it on `PATH` for every shell, agent shells
   included. Global npm tools install into it.
+- **Saved logins need `gnome-keyring`.** SDDM's PAM config already starts
+  and unlocks it with the login password. Electron apps cannot detect a
+  keyring under Hyprland and fall back to a weak built-in key, so T3 Code is
+  launched with `--password-store=gnome-libsecret`.
 - **Dictation is its own repo.** `Super+V` and the autostart call `voxtype` and
   `dictation`, which `~/repos/dictation` installs and documents. Without it the
   bind does nothing and the rest of the session is unaffected.

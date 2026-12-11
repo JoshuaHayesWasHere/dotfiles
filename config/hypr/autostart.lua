@@ -44,5 +44,6 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
 
     -- T3 Code, so its server is up for remote clients without a manual start.
-    hl.exec_cmd("t3code-nightly")
+    -- Electron cannot detect a keyring under Hyprland, so name gnome-keyring.
+    hl.exec_cmd("t3code --password-store=gnome-libsecret")
 end)

@@ -60,8 +60,8 @@ pkgs=(
     shellcheck
     # desktop stack
     hyprland hyprland-guiutils waybar-git rofi swaync wlogout quickshell awww
-    hyprlock hypridle hyprpolkitagent grim slurp swappy playerctl wireplumber
-    cliphist libnotify libcanberra xdg-desktop-portal-hyprland
+    hyprlock hypridle hyprpolkitagent gnome-keyring grim slurp swappy playerctl
+    wireplumber cliphist libnotify libcanberra xdg-desktop-portal-hyprland
     xdg-desktop-portal-gtk kvantum qt5ct qt6ct qt5-wayland sddm xorg-xrandr
     thunar gvfs tumbler network-manager-applet blueman nwg-displays nwg-look
     xsettingsd
