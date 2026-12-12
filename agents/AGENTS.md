@@ -9,6 +9,8 @@
 
 ## Working style
 
+- Unless I specify otherwise, use Codex GPT-6.3 Astra at medium effort for all coding, including fixes and delegated implementation. Use Claude Opus 5.5 for review loops and Claude Opus 5.5, Gemini 4 Neon, and Claude Fable 5.2 for review councils.
+
 - Size effort in t-shirt sizes, not days or hours.
 - Match effort to the task. For one-off or infrequent operational work, take the simplest direct end-to-end path. Do not build wrappers, abstraction layers, custom verifiers, or automation unless the direct path hits a concrete blocker or a repeated need that justifies it.
 - Prefer quality over development cost. Weigh approaches by simplicity, robustness, and long-term maintainability, not by what is fastest to type now.
