@@ -21,6 +21,7 @@
 
 ## Shipping code with JStack
 
+- If already assigned a workflow step, perform only that step. Never launch a second pipeline. Coordinators preserve the user's mode and delegate branch work without asking for drafts.
 - When a task will produce a PR, including a follow-up in an existing conversation, read `~/repos/jstack/skills/full-stop/SKILL.md` before implementation. Use `full-send` instead only when the user explicitly authorizes shipping this change. Editing locally, approving a design and asking for review do not authorize a merge.
-- In T3 this is a standing request to use `direct-workflow` for eligible unattended builds. Pass `mode: "review"` for Full Stop and `mode: "ship"` for Full Send. If already assigned a workflow step, perform only that step. Never launch a second pipeline. Coordinators must preserve the user's mode and delegate branch work without asking for drafts.
+- In T3 use the predefined `direct-task` workflow for standalone unattended builds as described in `direct-workflow`, including its exclusions. This fixed handoff is distinct from a dynamic workflow. Ask before any dynamic workflow or large agent batch as above. Pass `mode: "review"` for Full Stop and `mode: "ship"` for Full Send.
 - For in-thread delivery, run `no-comments`, push the branch, finish `review-loop` and verify the reviewed head before using `file-pr`. Apply these steps even when a local edit becomes a PR later. Never open an unreviewed draft. Check the current head's review evidence separately from CI before declaring readiness or merging. Follow `babysit-pr` after publication.
