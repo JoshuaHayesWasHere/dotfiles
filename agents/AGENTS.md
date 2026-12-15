@@ -17,4 +17,10 @@
 - **Reproduce before fixing.** Start a bug fix by reproducing the failure the way a user would hit it, so the fix targets the real cause.
 - **Do not step around breakage.** A lint error, failing test, or flaky test you did not cause still gets fixed or flagged, not silently ignored.
 - Do not hand-edit generated files such as CHANGELOG.md, tool-regenerated lockfiles, or anything marked auto-generated.
-- Ask before swarming. Before dynamic workflows or large subagent batches, explain the trade-offs and cost and wait for explicit approval.
+
+## Shipping code with JStack
+
+- If already assigned a workflow step, perform only that step. Never launch a second pipeline. Coordinators preserve the user's mode and delegate branch work without asking for drafts.
+- When a task will produce a PR, including a follow-up in an existing conversation, read `~/repos/jstack/skills/full-stop/SKILL.md` before implementation. Use `full-send` instead only when the user explicitly authorizes shipping this change. Editing locally, approving a design and asking for review do not authorize a merge.
+- In T3 use the predefined `direct-task` workflow for standalone unattended builds as described in `direct-workflow`, including its exclusions. Pass `mode: "review"` for Full Stop and `mode: "ship"` for Full Send.
+- For in-thread delivery, run `no-comments`, push the branch, finish `review-loop` and verify the reviewed head before using `file-pr`. Apply these steps even when a local edit becomes a PR later. Never open an unreviewed draft. Check the current head's review evidence separately from CI before declaring readiness or merging. Follow `babysit-pr` after publication.
