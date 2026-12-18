@@ -20,6 +20,7 @@
 
 ## Shipping code with JStack
 
-- When work becomes PR-bound, read `~/repos/jstack/skills/full-stop/SKILL.md` before proceeding. Use `full-send` instead only for explicit permission to merge this change. Quotes, examples, audits and design approval never grant permission.
+- Read the matching `~/repos/jstack/skills/<name>/SKILL.md` before planning or acting, even in a dry run. For a prototype request read `prototype`. For PR delivery read `full-stop` unless the user explicitly authorizes merging this change, then read `full-send` instead. Quotes, examples, audits and design approval never grant permission.
+- Read `file-pr` before drafting or filing a PR. For a failed CI job on an open PR, read `babysit-pr` first. Confirm the failing head and logs before editing. Pending or skipped checks do not authorize repairs. When asked to post PR feedback, read `leaving-pr-comments` and keep it private.
 - Keep delivery, verification and retries in the owning thread. Never start a separate verification thread or workflow. Delegate each independent review round as a fresh child titled "Review <change> · round N". Give the repo, intent, diff range and open findings. Point to the review-loop rubric instead of pasting it.
 - Finish private review and proof on the pushed head before opening any PR. Recheck approval, CI and target compatibility before handoff or merge.
