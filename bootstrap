@@ -87,7 +87,7 @@ fi
 # --force moves archinstall's default ~/.bashrc etc. aside instead of failing
 "$DOTS/install" --force
 # user-dirs.dirs names these; the wallpaper picker reads ~/Pictures/wallpapers
-mkdir -p "$HOME/Documents" "$HOME/Downloads" "$HOME/Pictures/wallpapers"
+mkdir -p "$HOME/Documents" "$HOME/Downloads" "$HOME/Pictures/wallpapers" "$HOME/Projects"
 
 log "Oh My Zsh + plugins"
 if [ ! -d "$HOME/.oh-my-zsh" ]; then
