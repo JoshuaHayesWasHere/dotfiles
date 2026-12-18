@@ -35,6 +35,7 @@ check "the Claude settings are linked" points_at "$HOME/.claude/settings.json" c
 check "Claude gets the global AGENTS.md" points_at "$HOME/.claude/CLAUDE.md" agents/AGENTS.md
 check "a dead link into the repo is replaced" test -e "$HOME/.claude/CLAUDE.md"
 check "Codex gets the global AGENTS.md" points_at "$HOME/.codex/AGENTS.md" agents/AGENTS.md
+check "Antigravity gets the global AGENTS.md" points_at "$HOME/.gemini/AGENTS.md" agents/AGENTS.md
 check "a second run changes nothing and exits 0" "$repo/install" --dry-run
 
 rm "$HOME/.zshrc"; echo mine > "$HOME/.zshrc"
