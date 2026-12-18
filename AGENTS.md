@@ -31,7 +31,7 @@ d=$(mktemp -d); XDG_RUNTIME_DIR="$d" Hyprland --verify-config -c "$PWD/config/hy
 
 - `~/dotfiles` is the live config: everything is symlinked from it, and Hyprland reloads its config when a file there changes. Make changes in a worktree; they go live when merged into `arch` and pulled into `~/dotfiles`. `./install --dry-run` in a worktree compares against the worktree's own paths, so its output means nothing there.
 - The main checkout often holds the owner's uncommitted work. Do not commit, stash or reset it unless asked.
-- `agents/AGENTS.md` is the global instruction file every agent on the machine loads (`install` links it for Claude Code and Codex). A change there changes every repo's agents.
+- `agents/AGENTS.md` is the global instruction file every agent on the machine loads (`install` links it for Claude Code, Codex and Antigravity). A change there changes every repo's agents.
 - Try a look change on the off-screen desktop in `docs/screenshots/README.md` before touching the real session.
 
 ## Rules

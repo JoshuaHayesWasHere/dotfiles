@@ -121,6 +121,7 @@ fi
 link claude/statusline.sh "$HOME/.claude/statusline.sh"
 link agents/AGENTS.md "$HOME/.claude/CLAUDE.md"
 link agents/AGENTS.md "$HOME/.codex/AGENTS.md"
+link agents/AGENTS.md "$HOME/.gemini/AGENTS.md"
 
 if [ "$system" -eq 1 ]; then
     [ "$(id -u)" -eq 0 ] || as_root=1
