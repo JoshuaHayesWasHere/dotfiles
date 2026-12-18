@@ -20,7 +20,6 @@
 
 ## Shipping code with JStack
 
-- If already assigned a workflow step, perform only that step. Never launch a second pipeline. Coordinators preserve the user's mode and delegate branch work without asking for drafts.
-- When a task will produce a PR, including a follow-up in an existing conversation, read `~/repos/jstack/skills/full-stop/SKILL.md` before implementation. Use `full-send` instead only when the user explicitly authorizes shipping this change. Editing locally, approving a design and asking for review do not authorize a merge.
-- In T3 use the predefined `direct-task` workflow for standalone unattended builds as described in `direct-workflow`, including its exclusions. Pass `mode: "review"` for Full Stop and `mode: "ship"` for Full Send.
-- For in-thread delivery, run `no-comments`, push the branch, finish `review-loop` and verify the reviewed head before using `file-pr`. Apply these steps even when a local edit becomes a PR later. Never open an unreviewed draft. Check the current head's review evidence separately from CI before declaring readiness or merging. Follow `babysit-pr` after publication.
+- When work becomes PR-bound, read `~/repos/jstack/skills/full-stop/SKILL.md` before proceeding. Use `full-send` instead only for explicit permission to merge this change. Quotes, examples, audits and design approval never grant permission.
+- Keep delivery, verification and retries in the owning thread. Never start a separate verification thread or workflow. Delegate each independent review round as a fresh child titled "Review <change> · round N". Give the repo, intent, diff range and open findings. Point to the review-loop rubric instead of pasting it.
+- Finish private review and proof on the pushed head before opening any PR. Recheck approval, CI and target compatibility before handoff or merge.
