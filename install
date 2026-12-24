@@ -73,7 +73,6 @@ link() {
 }
 
 # Shell, git, prompt, tmux
-link bin/winnifred "$HOME/.local/bin/winnifred"
 link bin/clip "$HOME/.local/bin/clip"
 link bin/awslogin "$HOME/.local/bin/awslogin"
 link bin/codex "$HOME/.local/bin/codex"

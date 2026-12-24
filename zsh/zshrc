@@ -59,7 +59,7 @@ alias grep='rg'
 # fzf (CTRL-R fuzzy history)
 command -v fzf >/dev/null 2>&1 && source <(fzf --zsh)
 
-# Portable helpers (clip/dclip, awslogin, winnifred) live in
+# Portable helpers (clip/dclip, awslogin) live in
 # ~/dotfiles/zsh/functions.zsh, sourced from ~/.zshenv so agent shells get
 # them too.
 
