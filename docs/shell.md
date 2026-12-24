@@ -52,7 +52,6 @@ Agent shells get plain coreutils and call `eza`/`bat`/`rg` by name.
 
 | Command | Runs |
 |---------|------|
-| `winnifred` | `uv run ~/repos/Winnifred/scripts/run-local.py`, a command in `bin/` (args pass through) |
 | `aa` | `uv run --project ~/repos/archaholics-anonymous aa`, an alias until the tool has earned a spot on `PATH`; graduating means `uv tool install --editable` (shim into `~/.local/bin`) and dropping the alias |
 | `hydra-lab` | `uv run --project ~/repos/hydra-lab hydra-lab`, same alias-until-graduated pattern as `aa` |
 | `cl` | `claude` (launch Claude Code) |

@@ -14,7 +14,7 @@ The parts that are easy to get wrong:
   `pipewire-pulse` serves the many apps (browsers included) that speak the
   PulseAudio API.
 - **`jq` and `uv` are not optional**: the Hyprland scripts and the quickshell
-  overview shell out to `jq`, and `winnifred` runs via `uv`.
+  overview shell out to `jq`, and the project shortcuts run via `uv`.
 - **The bar needs `waybar-git`** until the next waybar release (see
   `config/hypr/README.md`, which describes the Hyprland config itself).
 - **Oh My Zsh and its two extra plugins are not packages**: the framework comes
