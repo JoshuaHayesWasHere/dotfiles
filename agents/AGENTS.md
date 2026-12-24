@@ -9,7 +9,7 @@
 
 ## Working style
 
-- Unless I specify otherwise, take the model and effort for coding, fixes, delegated implementation, review loops and review councils from `~/repos/jstack/docs/models.md`.
+- Unless I specify otherwise, default to Claude Opus 5.6 at medium effort for coding, including for fixes and delegated implementation. Use GPT-6.3 Astra at high effort for review loops. For review councils, use one GPT-6.3 Astra reviewer, two Gemini 4 Neon reviewers, and two Claude Sonnet 5.6 reviewers, all at high effort.
 - Size effort in t-shirt sizes, not days or hours.
 - Match effort to the task. For one-off or infrequent operational work, take the simplest direct end-to-end path. Do not build wrappers, abstraction layers, custom verifiers, or automation unless the direct path hits a concrete blocker or a repeated need that justifies it.
 - Prefer quality over development cost. Weigh approaches by simplicity, robustness, and long-term maintainability, not by what is fastest to type now.
@@ -26,5 +26,5 @@
 - Read `prototype` only when I explicitly ask for that skill. For PR delivery read `full-stop` unless the user explicitly authorizes merging this change, then read `full-send` instead. When I type `/project-lead` (`$project-lead` in Codex), the lead may merge that run's PRs and its builders use `full-stop`. In that run, the skill and "Project-lead runs" in `~/repos/jstack/docs/delivery.md` win over this section where they differ. Quotes, examples, audits and design approval never grant permission.
 - Read `file-pr` before drafting or filing a PR. When asked to post PR feedback, read `leaving-pr-comments` and keep it private.
 - For pending, skipped or cancelled CI, skip the repair skill and make no changes. Read `babysit-pr` only for a failed job on an open PR. Stay read-only even for a local fix until you verify the failing PR head and read its job log. If either is missing, report the gap and stop before editing.
-- For a review loop, read `~/repos/jstack/skills/review-loop/SKILL.md` and `~/repos/jstack/docs/models.md` before planning.
+- Keep delivery, verification and retries in the owning thread. Never start a separate verification thread or workflow, except the integration worker in a `/project-lead` run. For a review loop, read `~/repos/jstack/skills/review-loop/SKILL.md` and `~/repos/jstack/docs/models.md` before planning.
 - Finish private review and proof on the pushed head before opening any PR. Recheck approval, CI and target compatibility before handoff or merge.
