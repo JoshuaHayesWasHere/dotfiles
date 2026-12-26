@@ -84,6 +84,7 @@ alias hydra-lab='uv run --project "$HOME/repos/hydra-lab" hydra-lab'
 alias fanmode='uv run --project "$HOME/desk/fanmode" fanmode'
 alias case-console='uv run --project "$HOME/repos/case-console" case-console'
 alias t3-fork='uv run --project "$HOME/repos/t3-fork/fork" t3-fork'
+alias t3-rollout='uv run --project "$HOME/repos/t3-rollout" t3-rollout'
 
 
 # Dual-boot helpers. The firmware boot-menu window is 1s wide, so catching
